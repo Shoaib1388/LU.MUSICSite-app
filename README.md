@@ -1,1 +1,1 @@
-# LU.MUSICSite-app
+# LU-MUSIC
